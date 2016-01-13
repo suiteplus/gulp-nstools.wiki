@@ -20,6 +20,7 @@ Ideas to Bundle!
 | `@ns.name` | `String` | `false` | Script Name. Default `nsId.replace(/_|-/g, ' ')` | 
 | `@ns.libs` | `Array<String>` | `false` | File path of each script dependence. |
 | `@ns.parameters` | `Array<String>` | `false` | List of parameters. |
+| `@ns.records` | `Array<String>` | `false` | List of records that script will be applied. |
 
 #### Example
 
