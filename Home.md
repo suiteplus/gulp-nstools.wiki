@@ -50,3 +50,12 @@ Ideas to Bundle!
  ]
 }
 ```
+##### SC-module1-main.js
+```javascript
+// @ns.id 'module_sc'
+// @ns.type 'schedule'
+'use strict';
+module.exports = {
+// ...
+};
+```
