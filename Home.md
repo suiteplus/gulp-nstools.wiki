@@ -1,5 +1,26 @@
 Ideas to Bundle!
 
+### Bundle Properties
+
+#### `bundle.json`
+
+| Property  | Type   |Description  | 
+| ------ | ------------------- | ------------|
+| `name` | `String` | Module Name. Default `path.basename(__dirname)`. |
+| `sourceDir` | `String` | Source directory. Default `'${__dirname}/src'`. |
+| `scripts` | `Array<String>` | File name of each script. Must be include in `'${sourceDir}/[script-name](.js)?'`. | 
+| `externalRecords` | `Array<String>` | Records Type ID. | 
+
+### Script Annotations
+
+| Property  | Type   | Required | Description  | 
+| ------ | --------- | ---------- | ------------|
+| `@ns.id` | `String` | `true` |  Script ID. Max Length 10. | 
+| `@ns.type` | `String` | `true` | Script type: `schedule`, `user-event`, `suitelet`, `restlet`, `client`. |
+| `@ns.name` | `String` | `false` | Script Name. Default `nsId.replace(/_|-/g, ' ')` | 
+
+#### Example
+
 ```
 +-- gulpfile.js
 +-- module1
