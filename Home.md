@@ -18,7 +18,7 @@ Ideas to Bundle!
 | `@ns.id` | `String` | `true` |  Script ID. Max Length 10. | 
 | `@ns.type` | `String` | `true` | Script type: `schedule`, `user-event`, `suitelet`, `restlet`, `client`. |
 | `@ns.name` | `String` | `false` | Script Name. Default `nsId.replace(/_|-/g, ' ')` | 
-| `@ns.libs` | `Array<String>` | File path of each script dependence. |
+| `@ns.libs` | `Array<String>` | `false` | File path of each script dependence. |
 
 #### Example
 
