@@ -1,8 +1,8 @@
 Ideas to Bundle!
 
-### Bundle Properties
+## Bundle Properties
 
-#### `bundle.json`
+### `bundle.json`
 
 | Property  | Type   |Description  | 
 | ------ | ------------------- | ------------|
@@ -11,7 +11,7 @@ Ideas to Bundle!
 | `scripts` | `Array<String>` | File name of each script. Must be include in `'${sourceDir}/[script-name](.js)?'`. | 
 | `externalRecords` | `Array<String>` | Records Type ID. | 
 
-### Script Annotations
+## Script Annotations
 
 | Property  | Type   | Required | Description  | 
 | ------ | --------- | ---------- | ------------|
@@ -22,7 +22,30 @@ Ideas to Bundle!
 | `@ns.parameters` | `Array<String>` | `false` | List of parameters. |
 | `@ns.records` | `Array<String>` | `false` | List of records that script will be applied. |
 
-#### Example
+### Default Functions for Each SuiteScript
+
+#### Client
+* pageInit
+* saveRecord
+
+#### Restlet
+* delete
+* get
+* post
+* put
+
+#### Schedule
+* process
+
+#### Suitelet
+* execute
+
+#### User Event
+* beforeLoad
+* beforeSubmit
+* afterSubmit
+
+### Example
 
 ```
 +-- gulpfile.js
